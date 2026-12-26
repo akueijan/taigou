@@ -1,0 +1,92 @@
+[
+  {
+    "name": "player-infantry-ready",
+    "clearFraction": 0.6429634094238281,
+    "whiteFraction": 0.000049591064453125
+  },
+  {
+    "name": "player-infantry-walk",
+    "clearFraction": 0.6860160827636719,
+    "whiteFraction": 0.000072479248046875
+  },
+  {
+    "name": "player-infantry-strike",
+    "clearFraction": 0.7710494995117188,
+    "whiteFraction": 0.000087738037109375
+  },
+  {
+    "name": "enemy-infantry-ready",
+    "clearFraction": 0.6632156372070312,
+    "whiteFraction": 0.000064849853515625
+  },
+  {
+    "name": "enemy-infantry-walk",
+    "clearFraction": 0.6829261779785156,
+    "whiteFraction": 0.00002288818359375
+  },
+  {
+    "name": "enemy-infantry-strike",
+    "clearFraction": 0.7670555114746094,
+    "whiteFraction": 0.0000152587890625
+  },
+  {
+    "name": "player-infantry-down-ready",
+    "clearFraction": 0.5681838989257812,
+    "whiteFraction": 0.0001373291015625
+  },
+  {
+    "name": "player-infantry-up-ready",
+    "clearFraction": 0.560028076171875,
+    "whiteFraction": 0.00005340576171875
+  },
+  {
+    "name": "player-infantry-down-walk",
+    "clearFraction": 0.6005783081054688,
+    "whiteFraction": 0.0005950927734375
+  },
+  {
+    "name": "player-infantry-up-walk",
+    "clearFraction": 0.5962982177734375,
+    "whiteFraction": 0.00006866455078125
+  },
+  {
+    "name": "player-infantry-down-strike",
+    "clearFraction": 0.6484527587890625,
+    "whiteFraction": 0.00005340576171875
+  },
+  {
+    "name": "player-infantry-up-strike",
+    "clearFraction": 0.6432533264160156,
+    "whiteFraction": 0.000011444091796875
+  },
+  {
+    "name": "enemy-infantry-down-ready",
+    "clearFraction": 0.51324462890625,
+    "whiteFraction": 0.000156402587890625
+  },
+  {
+    "name": "enemy-infantry-up-ready",
+    "clearFraction": 0.5097999572753906,
+    "whiteFraction": 0.00008392333984375
+  },
+  {
+    "name": "enemy-infantry-down-walk",
+    "clearFraction": 0.5640296936035156,
+    "whiteFraction": 0.000278472900390625
+  },
+  {
+    "name": "enemy-infantry-up-walk",
+    "clearFraction": 0.5594329833984375,
+    "whiteFraction": 0.000072479248046875
+  },
+  {
+    "name": "enemy-infantry-down-strike",
+    "clearFraction": 0.6016426086425781,
+    "whiteFraction": 0.00042724609375
+  },
+  {
+    "name": "enemy-infantry-up-strike",
+    "clearFraction": 0.6453933715820312,
+    "whiteFraction": 0.00067901611328125
+  }
+]

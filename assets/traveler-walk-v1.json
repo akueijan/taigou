@@ -1,0 +1,101 @@
+{
+  "frames": {
+    "walk-0": {
+      "frame": {
+        "x": 77,
+        "y": 8,
+        "w": 370,
+        "h": 755
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 29,
+        "y": 11,
+        "w": 370,
+        "h": 755
+      },
+      "sourceSize": {
+        "w": 414,
+        "h": 776
+      }
+    },
+    "walk-1": {
+      "frame": {
+        "x": 585,
+        "y": 8,
+        "w": 351,
+        "h": 756
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 25,
+        "y": 10,
+        "w": 351,
+        "h": 756
+      },
+      "sourceSize": {
+        "w": 414,
+        "h": 776
+      }
+    },
+    "walk-2": {
+      "frame": {
+        "x": 1092,
+        "y": 8,
+        "w": 385,
+        "h": 751
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 20,
+        "y": 15,
+        "w": 385,
+        "h": 751
+      },
+      "sourceSize": {
+        "w": 414,
+        "h": 776
+      }
+    },
+    "walk-3": {
+      "frame": {
+        "x": 1605,
+        "y": 9,
+        "w": 359,
+        "h": 754
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 21,
+        "y": 12,
+        "w": 359,
+        "h": 754
+      },
+      "sourceSize": {
+        "w": 414,
+        "h": 776
+      }
+    }
+  },
+  "meta": {
+    "image": "traveler-walk-v1.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 2048,
+      "h": 768
+    },
+    "scale": "1",
+    "frameCount": 4,
+    "footBaseline": 766,
+    "footCenters": [
+      38.24,
+      -37.65,
+      27.22,
+      0.49
+    ]
+  }
+}

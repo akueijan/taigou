@@ -1,0 +1,212 @@
+[
+  {
+    "name": "player-cavalry-ready",
+    "clearFraction": 0.6743927001953125,
+    "whiteFraction": 0
+  },
+  {
+    "name": "player-cavalry-walk",
+    "clearFraction": 0.6361656188964844,
+    "whiteFraction": 0.00000762939453125
+  },
+  {
+    "name": "player-cavalry-strike",
+    "clearFraction": 0.7228317260742188,
+    "whiteFraction": 0
+  },
+  {
+    "name": "enemy-cavalry-ready",
+    "clearFraction": 0.666748046875,
+    "whiteFraction": 0
+  },
+  {
+    "name": "enemy-cavalry-walk",
+    "clearFraction": 0.6522216796875,
+    "whiteFraction": 0.000011444091796875
+  },
+  {
+    "name": "enemy-cavalry-strike",
+    "clearFraction": 0.6717338562011719,
+    "whiteFraction": 0.00000762939453125
+  },
+  {
+    "name": "player-infantry-down-ready",
+    "clearFraction": 0.5636215209960938,
+    "whiteFraction": 0
+  },
+  {
+    "name": "player-infantry-up-ready",
+    "clearFraction": 0.5556373596191406,
+    "whiteFraction": 0
+  },
+  {
+    "name": "player-infantry-down-walk",
+    "clearFraction": 0.5885276794433594,
+    "whiteFraction": 0
+  },
+  {
+    "name": "player-infantry-up-walk",
+    "clearFraction": 0.5939292907714844,
+    "whiteFraction": 0
+  },
+  {
+    "name": "player-infantry-down-strike",
+    "clearFraction": 0.6515731811523438,
+    "whiteFraction": 0
+  },
+  {
+    "name": "player-infantry-up-strike",
+    "clearFraction": 0.6453590393066406,
+    "whiteFraction": 0
+  },
+  {
+    "name": "player-cavalry-down-ready",
+    "clearFraction": 0.7912330627441406,
+    "whiteFraction": 0
+  },
+  {
+    "name": "player-cavalry-up-ready",
+    "clearFraction": 0.7976036071777344,
+    "whiteFraction": 0
+  },
+  {
+    "name": "player-cavalry-down-walk",
+    "clearFraction": 0.803009033203125,
+    "whiteFraction": 0
+  },
+  {
+    "name": "player-cavalry-up-walk",
+    "clearFraction": 0.8113861083984375,
+    "whiteFraction": 0
+  },
+  {
+    "name": "player-cavalry-down-strike",
+    "clearFraction": 0.7821922302246094,
+    "whiteFraction": 0
+  },
+  {
+    "name": "player-cavalry-up-strike",
+    "clearFraction": 0.7787246704101562,
+    "whiteFraction": 0
+  },
+  {
+    "name": "player-guns-down-ready",
+    "clearFraction": 0.49898529052734375,
+    "whiteFraction": 0.000041961669921875
+  },
+  {
+    "name": "player-guns-up-ready",
+    "clearFraction": 0.479736328125,
+    "whiteFraction": 0
+  },
+  {
+    "name": "player-guns-down-walk",
+    "clearFraction": 0.5045585632324219,
+    "whiteFraction": 0.000019073486328125
+  },
+  {
+    "name": "player-guns-up-walk",
+    "clearFraction": 0.4991035461425781,
+    "whiteFraction": 0
+  },
+  {
+    "name": "player-guns-down-strike",
+    "clearFraction": 0.5846633911132812,
+    "whiteFraction": 0
+  },
+  {
+    "name": "player-guns-up-strike",
+    "clearFraction": 0.5903472900390625,
+    "whiteFraction": 0
+  },
+  {
+    "name": "enemy-infantry-down-ready",
+    "clearFraction": 0.5125312805175781,
+    "whiteFraction": 0.000019073486328125
+  },
+  {
+    "name": "enemy-infantry-up-ready",
+    "clearFraction": 0.5078773498535156,
+    "whiteFraction": 0.000003814697265625
+  },
+  {
+    "name": "enemy-infantry-down-walk",
+    "clearFraction": 0.5657844543457031,
+    "whiteFraction": 0.000003814697265625
+  },
+  {
+    "name": "enemy-infantry-up-walk",
+    "clearFraction": 0.5584602355957031,
+    "whiteFraction": 0
+  },
+  {
+    "name": "enemy-infantry-down-strike",
+    "clearFraction": 0.5992507934570312,
+    "whiteFraction": 0.00011444091796875
+  },
+  {
+    "name": "enemy-infantry-up-strike",
+    "clearFraction": 0.6457138061523438,
+    "whiteFraction": 0.00000762939453125
+  },
+  {
+    "name": "enemy-cavalry-down-ready",
+    "clearFraction": 0.7828369140625,
+    "whiteFraction": 0
+  },
+  {
+    "name": "enemy-cavalry-up-ready",
+    "clearFraction": 0.7802047729492188,
+    "whiteFraction": 0
+  },
+  {
+    "name": "enemy-cavalry-down-walk",
+    "clearFraction": 0.7865447998046875,
+    "whiteFraction": 0
+  },
+  {
+    "name": "enemy-cavalry-up-walk",
+    "clearFraction": 0.7923049926757812,
+    "whiteFraction": 0
+  },
+  {
+    "name": "enemy-cavalry-down-strike",
+    "clearFraction": 0.7716598510742188,
+    "whiteFraction": 0
+  },
+  {
+    "name": "enemy-cavalry-up-strike",
+    "clearFraction": 0.7729454040527344,
+    "whiteFraction": 0
+  },
+  {
+    "name": "enemy-guns-down-ready",
+    "clearFraction": 0.47217559814453125,
+    "whiteFraction": 0.000003814697265625
+  },
+  {
+    "name": "enemy-guns-up-ready",
+    "clearFraction": 0.48370361328125,
+    "whiteFraction": 0
+  },
+  {
+    "name": "enemy-guns-down-walk",
+    "clearFraction": 0.5033798217773438,
+    "whiteFraction": 0.000003814697265625
+  },
+  {
+    "name": "enemy-guns-up-walk",
+    "clearFraction": 0.5073509216308594,
+    "whiteFraction": 0
+  },
+  {
+    "name": "enemy-guns-down-strike",
+    "clearFraction": 0.5112800598144531,
+    "whiteFraction": 0
+  },
+  {
+    "name": "enemy-guns-up-strike",
+    "clearFraction": 0.5531158447265625,
+    "whiteFraction": 0
+  }
+]

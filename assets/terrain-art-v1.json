@@ -1,0 +1,132 @@
+{
+  "frames": {
+    "terrain-0": {
+      "frame": {
+        "x": 39,
+        "y": 169,
+        "w": 447,
+        "h": 286
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 447,
+        "h": 286
+      },
+      "sourceSize": {
+        "w": 447,
+        "h": 286
+      }
+    },
+    "terrain-1": {
+      "frame": {
+        "x": 518,
+        "y": 111,
+        "w": 490,
+        "h": 343
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 490,
+        "h": 343
+      },
+      "sourceSize": {
+        "w": 490,
+        "h": 343
+      }
+    },
+    "terrain-2": {
+      "frame": {
+        "x": 1034,
+        "y": 102,
+        "w": 482,
+        "h": 350
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 482,
+        "h": 350
+      },
+      "sourceSize": {
+        "w": 482,
+        "h": 350
+      }
+    },
+    "terrain-3": {
+      "frame": {
+        "x": 32,
+        "y": 591,
+        "w": 454,
+        "h": 338
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 454,
+        "h": 338
+      },
+      "sourceSize": {
+        "w": 454,
+        "h": 338
+      }
+    },
+    "terrain-4": {
+      "frame": {
+        "x": 514,
+        "y": 632,
+        "w": 483,
+        "h": 288
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 483,
+        "h": 288
+      },
+      "sourceSize": {
+        "w": 483,
+        "h": 288
+      }
+    },
+    "terrain-5": {
+      "frame": {
+        "x": 1035,
+        "y": 710,
+        "w": 479,
+        "h": 210
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 479,
+        "h": 210
+      },
+      "sourceSize": {
+        "w": 479,
+        "h": 210
+      }
+    }
+  },
+  "meta": {
+    "image": "terrain-art-v1.png",
+    "size": {
+      "w": 1536,
+      "h": 1024
+    },
+    "scale": "1"
+  }
+}

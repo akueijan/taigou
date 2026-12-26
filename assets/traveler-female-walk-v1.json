@@ -1,0 +1,101 @@
+{
+  "frames": {
+    "walk-0": {
+      "frame": {
+        "x": 95,
+        "y": 23,
+        "w": 334,
+        "h": 688
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 41,
+        "y": 10,
+        "w": 334,
+        "h": 688
+      },
+      "sourceSize": {
+        "w": 406,
+        "h": 708
+      }
+    },
+    "walk-1": {
+      "frame": {
+        "x": 675,
+        "y": 23,
+        "w": 274,
+        "h": 688
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 78,
+        "y": 10,
+        "w": 274,
+        "h": 688
+      },
+      "sourceSize": {
+        "w": 406,
+        "h": 708
+      }
+    },
+    "walk-2": {
+      "frame": {
+        "x": 1177,
+        "y": 22,
+        "w": 348,
+        "h": 687
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 37,
+        "y": 11,
+        "w": 348,
+        "h": 687
+      },
+      "sourceSize": {
+        "w": 406,
+        "h": 708
+      }
+    },
+    "walk-3": {
+      "frame": {
+        "x": 1741,
+        "y": 22,
+        "w": 339,
+        "h": 688
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 58,
+        "y": 10,
+        "w": 339,
+        "h": 688
+      },
+      "sourceSize": {
+        "w": 406,
+        "h": 708
+      }
+    }
+  },
+  "meta": {
+    "image": "traveler-female-walk-v1.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 2172,
+      "h": 724
+    },
+    "scale": "1",
+    "frameCount": 4,
+    "footBaseline": 698,
+    "footCenters": [
+      35.82,
+      -12.56,
+      39.03,
+      23.97
+    ]
+  }
+}

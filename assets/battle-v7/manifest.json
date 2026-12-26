@@ -1,0 +1,182 @@
+[
+  {
+    "name": "player-horseArcher-ready",
+    "clearFraction": 0.6945915222167969,
+    "whiteFraction": 0.008426666259765625
+  },
+  {
+    "name": "player-horseArcher-walk",
+    "clearFraction": 0.6746025085449219,
+    "whiteFraction": 0.00904083251953125
+  },
+  {
+    "name": "player-horseArcher-strike",
+    "clearFraction": 0.6742630004882812,
+    "whiteFraction": 0.04152679443359375
+  },
+  {
+    "name": "player-horseArcher-down-ready",
+    "clearFraction": 0.7481422424316406,
+    "whiteFraction": 0.01145172119140625
+  },
+  {
+    "name": "player-horseArcher-up-ready",
+    "clearFraction": 0.7457847595214844,
+    "whiteFraction": 0.010223388671875
+  },
+  {
+    "name": "player-horseArcher-down-walk",
+    "clearFraction": 0.7393569946289062,
+    "whiteFraction": 0.012218475341796875
+  },
+  {
+    "name": "player-horseArcher-up-walk",
+    "clearFraction": 0.7228889465332031,
+    "whiteFraction": 0.011043548583984375
+  },
+  {
+    "name": "player-horseArcher-down-strike",
+    "clearFraction": 0.6973457336425781,
+    "whiteFraction": 0.0382232666015625
+  },
+  {
+    "name": "player-horseArcher-up-strike",
+    "clearFraction": 0.7225685119628906,
+    "whiteFraction": 0.034610748291015625
+  },
+  {
+    "name": "enemy-horseArcher-ready",
+    "clearFraction": 0.7054862976074219,
+    "whiteFraction": 0.008087158203125
+  },
+  {
+    "name": "enemy-horseArcher-walk",
+    "clearFraction": 0.6885223388671875,
+    "whiteFraction": 0.009433746337890625
+  },
+  {
+    "name": "enemy-horseArcher-strike",
+    "clearFraction": 0.6791343688964844,
+    "whiteFraction": 0.041698455810546875
+  },
+  {
+    "name": "enemy-horseArcher-down-ready",
+    "clearFraction": 0.7625694274902344,
+    "whiteFraction": 0.01078033447265625
+  },
+  {
+    "name": "enemy-horseArcher-up-ready",
+    "clearFraction": 0.7926406860351562,
+    "whiteFraction": 0.010845184326171875
+  },
+  {
+    "name": "enemy-horseArcher-down-walk",
+    "clearFraction": 0.7374725341796875,
+    "whiteFraction": 0.0161895751953125
+  },
+  {
+    "name": "enemy-horseArcher-up-walk",
+    "clearFraction": 0.7729377746582031,
+    "whiteFraction": 0.006343841552734375
+  },
+  {
+    "name": "enemy-horseArcher-down-strike",
+    "clearFraction": 0.7651214599609375,
+    "whiteFraction": 0.027744293212890625
+  },
+  {
+    "name": "enemy-horseArcher-up-strike",
+    "clearFraction": 0.777435302734375,
+    "whiteFraction": 0.0390625
+  },
+  {
+    "name": "player-gunCavalry-ready",
+    "clearFraction": 0.7014427185058594,
+    "whiteFraction": 0.001316070556640625
+  },
+  {
+    "name": "player-gunCavalry-walk",
+    "clearFraction": 0.6821098327636719,
+    "whiteFraction": 0.00231170654296875
+  },
+  {
+    "name": "player-gunCavalry-strike",
+    "clearFraction": 0.6727333068847656,
+    "whiteFraction": 0.008289337158203125
+  },
+  {
+    "name": "player-gunCavalry-down-ready",
+    "clearFraction": 0.7539939880371094,
+    "whiteFraction": 0.000545501708984375
+  },
+  {
+    "name": "player-gunCavalry-up-ready",
+    "clearFraction": 0.739044189453125,
+    "whiteFraction": 0.0013580322265625
+  },
+  {
+    "name": "player-gunCavalry-down-walk",
+    "clearFraction": 0.75079345703125,
+    "whiteFraction": 0.000644683837890625
+  },
+  {
+    "name": "player-gunCavalry-up-walk",
+    "clearFraction": 0.7186813354492188,
+    "whiteFraction": 0.0013275146484375
+  },
+  {
+    "name": "player-gunCavalry-down-strike",
+    "clearFraction": 0.7490043640136719,
+    "whiteFraction": 0.000720977783203125
+  },
+  {
+    "name": "player-gunCavalry-up-strike",
+    "clearFraction": 0.7172775268554688,
+    "whiteFraction": 0.003582000732421875
+  },
+  {
+    "name": "enemy-gunCavalry-ready",
+    "clearFraction": 0.7209854125976562,
+    "whiteFraction": 0.0029296875
+  },
+  {
+    "name": "enemy-gunCavalry-walk",
+    "clearFraction": 0.6905288696289062,
+    "whiteFraction": 0.002536773681640625
+  },
+  {
+    "name": "enemy-gunCavalry-strike",
+    "clearFraction": 0.7129058837890625,
+    "whiteFraction": 0.00397491455078125
+  },
+  {
+    "name": "enemy-gunCavalry-down-ready",
+    "clearFraction": 0.7737960815429688,
+    "whiteFraction": 0.0007781982421875
+  },
+  {
+    "name": "enemy-gunCavalry-up-ready",
+    "clearFraction": 0.76568603515625,
+    "whiteFraction": 0.0006561279296875
+  },
+  {
+    "name": "enemy-gunCavalry-down-walk",
+    "clearFraction": 0.7309341430664062,
+    "whiteFraction": 0.000904083251953125
+  },
+  {
+    "name": "enemy-gunCavalry-up-walk",
+    "clearFraction": 0.7459907531738281,
+    "whiteFraction": 0.00154876708984375
+  },
+  {
+    "name": "enemy-gunCavalry-down-strike",
+    "clearFraction": 0.7624969482421875,
+    "whiteFraction": 0.002498626708984375
+  },
+  {
+    "name": "enemy-gunCavalry-up-strike",
+    "clearFraction": 0.7427787780761719,
+    "whiteFraction": 0.0011138916015625
+  }
+]

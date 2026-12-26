@@ -1,0 +1,101 @@
+{
+  "frames": {
+    "walk-0": {
+      "frame": {
+        "x": 73,
+        "y": 7,
+        "w": 364,
+        "h": 697
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 26,
+        "y": 13,
+        "w": 364,
+        "h": 697
+      },
+      "sourceSize": {
+        "w": 428,
+        "h": 720
+      }
+    },
+    "walk-1": {
+      "frame": {
+        "x": 639,
+        "y": 7,
+        "w": 283,
+        "h": 700
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 49,
+        "y": 10,
+        "w": 283,
+        "h": 700
+      },
+      "sourceSize": {
+        "w": 428,
+        "h": 720
+      }
+    },
+    "walk-2": {
+      "frame": {
+        "x": 1164,
+        "y": 7,
+        "w": 378,
+        "h": 692
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 30,
+        "y": 18,
+        "w": 378,
+        "h": 692
+      },
+      "sourceSize": {
+        "w": 428,
+        "h": 720
+      }
+    },
+    "walk-3": {
+      "frame": {
+        "x": 1687,
+        "y": 7,
+        "w": 338,
+        "h": 696
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 10,
+        "y": 14,
+        "w": 338,
+        "h": 696
+      },
+      "sourceSize": {
+        "w": 428,
+        "h": 720
+      }
+    }
+  },
+  "meta": {
+    "image": "villager-walk-v1.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 2172,
+      "h": 724
+    },
+    "scale": "1",
+    "frameCount": 4,
+    "footBaseline": 710,
+    "footCenters": [
+      -8.91,
+      -52.14,
+      -1.28,
+      -32.4
+    ]
+  }
+}
